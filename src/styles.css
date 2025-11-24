@@ -1,1 +1,44 @@
 /* You can add global styles to this file, and also import other style files */
+
+@import url('@better/bds-tokens/css/clinical-applications-light.css');
+/* default BDS font */
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
+
+:root {
+  /* overwrite variables */
+  /*--bds-typography-font-family-default: "Libertinus Serif", serif;*/
+  /*--bds-color-background-20: #E8DAFF;*/
+}
+
+body {
+  font-family: var(--bds-typography-font-family-default);
+  font-optical-sizing: auto;
+  margin: 0;
+  padding: 20px;
+  background-color: var(--bds-color-background-20);
+}
+
+h1 {
+  color: var(--bds-color-text-primary);
+
+  /* typography/heading/xl */
+  font-family: var(--bds-typography-font-family-default);
+  font-size: var(--bds-typography-font-size-8);
+  font-style: normal;
+  font-weight: 700;
+  line-height: var(--bds-typography-line-height-8); /* 127.273% */
+  letter-spacing: var(--bds-typography-letter-spacing-wider);
+}
+
+h3 {
+  color: var(--bds-color-text-primary);
+
+  /* typography/heading/m */
+  font-family: var(--bds-typography-font-family-default);
+  font-size: var(--bds-typography-font-size-6);
+  font-style: normal;
+  font-weight: 700;
+  line-height: var(--bds-typography-line-height-6); /* 144.444% */
+  letter-spacing: var(--bds-typography-letter-spacing-wide);
+}
